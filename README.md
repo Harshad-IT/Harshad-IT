@@ -1,16 +1,37 @@
-## Hi there 👋
+## 👋 Hi, I'm Harshad Jadhav
+🎓 **BSc IT Student**  
+💻 Learning programming and computer fundamentals  
+🌱 Currently focusing on *Python*  
+🚀 Goal: Build strong fundamentals and real-world projects  
+🏋️ Interested in fitness and self-improvement  
 
-<!--
-**Harshad-IT/Harshad-IT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🛠️ Skills (Learning & Practicing)
+- Coding Languages
+- Problem Solving
+- Programming Fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📂 Repositories
+Here you’ll find:
+- 📘 College practicals & notes  
+- 🧠 Practice programs  
+- 🧪 Beginner-friendly mini projects  
+
+---
+
+## 📈 What I'm Working On
+- Improving coding consistency  
+- Strengthening problem-solving skills  
+- Building small projects  
+
+---
+
+## 📫 Connect with Me
+- GitHub: https://github.com/harshadjadhav
+
+---
+
+⭐ Learning to build. Building to learn.
